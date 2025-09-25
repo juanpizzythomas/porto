@@ -1,0 +1,440 @@
+/* ===== MOBILE LAYOUT STYLES ===== */
+
+/* Mobile App Container */
+.mobile-app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #f5f5f5;
+  overflow: hidden;
+}
+
+/* Mobile Top Bar */
+.mobile-top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  position: relative;
+  z-index: 30;
+  min-height: 60px;
+}
+
+/* Mobile Logo */
+.mobile-logo {
+  height: 28px;
+  width: auto;
+  max-width: 150px;
+}
+
+/* Mobile Top Icons */
+.mobile-top-icons {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.mobile-icon {
+  font-size: 1.25rem;
+  color: #6b7280;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+  min-width: 44px;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mobile-icon:hover {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.mobile-icon:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+/* Mobile Menu Toggle */
+.mobile-menu-toggle {
+  background: none;
+  border: none;
+  font-size: 1.25rem;
+  color: #6b7280;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+  min-width: 44px;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mobile-menu-toggle:hover {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.mobile-menu-toggle:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+/* Mobile Main Content */
+.mobile-main-content {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 1rem;
+  background: #f5f5f5;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ===== SIDEBAR OVERLAY ===== */
+
+/* Mobile Sidebar Overlay */
+.mobile-sidebar-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  display: flex;
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Mobile Sidebar Content */
+.mobile-sidebar-content {
+  width: 85%;
+  max-width: 320px;
+  height: 100%;
+  background: white;
+  overflow-y: auto;
+  overflow-x: hidden;
+  animation: slideInLeft 0.3s ease-out;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+/* Sidebar Container */
+.sidebar-container {
+  width: 100%;
+  padding: 1rem;
+  position: relative;
+}
+
+/* Sidebar Close Button */
+.sidebar-close-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: #6b7280;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+  min-width: 44px;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sidebar-close-btn:hover {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.sidebar-close-btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+/* ===== MOBILE NAVIGATION ===== */
+
+/* Mobile Navigation Buttons */
+.mobile-nav-buttons {
+  display: flex;
+  justify-content: space-around;
+  padding: 0.75rem 0;
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.mobile-nav-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: none;
+  border: none;
+  color: #6b7280;
+  font-size: 0.75rem;
+  padding: 0.5rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-radius: 8px;
+  min-width: 60px;
+  min-height: 60px;
+  justify-content: center;
+  gap: 0.25rem;
+}
+
+.mobile-nav-button:hover {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.mobile-nav-button.active {
+  color: #007bff;
+  background: #dbeafe;
+}
+
+.mobile-nav-button svg {
+  font-size: 1.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.mobile-nav-button span {
+  font-weight: 500;
+  line-height: 1;
+}
+
+/* ===== MOBILE PROFILE SECTION ===== */
+
+.mobile-profile-section {
+  padding: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+  background: white;
+  margin-bottom: 0.5rem;
+}
+
+.mobile-profile-pic {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #e5e7eb;
+}
+
+/* ===== MOBILE POST INPUT ===== */
+
+.mobile-post-input {
+  padding: 1rem;
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  margin-bottom: 0.5rem;
+}
+
+.mobile-post-input input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 20px;
+  border: 1px solid #d1d5db;
+  margin-bottom: 0.75rem;
+  font-size: 0.875rem;
+  background: #f9fafb;
+  transition: all 0.2s ease;
+}
+
+.mobile-post-input input:focus {
+  outline: none;
+  border-color: #007bff;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+.mobile-post-options {
+  display: flex;
+  justify-content: space-around;
+  gap: 0.5rem;
+}
+
+.mobile-post-options button {
+  background: none;
+  border: none;
+  color: #6b7280;
+  font-size: 0.875rem;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  border-radius: 16px;
+  transition: all 0.2s ease;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.mobile-post-options button:hover {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+/* ===== ANIMATIONS ===== */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideOutLeft {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+/* ===== RESPONSIVE BREAKPOINTS ===== */
+
+/* Small phones (320px to 480px) */
+@media (max-width: 480px) {
+  .mobile-top-bar {
+    padding: 0.5rem 0.75rem;
+  }
+  
+  .mobile-logo {
+    height: 24px;
+    max-width: 120px;
+  }
+  
+  .mobile-main-content {
+    padding: 0.75rem;
+  }
+  
+  .mobile-sidebar-content {
+    width: 90%;
+  }
+  
+  .sidebar-container {
+    padding: 0.75rem;
+  }
+  
+  .mobile-nav-button {
+    min-width: 50px;
+    min-height: 50px;
+    font-size: 0.7rem;
+  }
+  
+  .mobile-nav-button svg {
+    font-size: 1.1rem;
+  }
+}
+
+/* Medium phones (481px to 767px) */
+@media (min-width: 481px) and (max-width: 767px) {
+  .mobile-sidebar-content {
+    width: 80%;
+  }
+}
+
+/* ===== SCROLLBAR STYLING ===== */
+.mobile-main-content,
+.mobile-sidebar-content {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e0 #f7fafc;
+}
+
+.mobile-main-content::-webkit-scrollbar,
+.mobile-sidebar-content::-webkit-scrollbar {
+  width: 4px;
+}
+
+.mobile-main-content::-webkit-scrollbar-track,
+.mobile-sidebar-content::-webkit-scrollbar-track {
+  background: #f7fafc;
+}
+
+.mobile-main-content::-webkit-scrollbar-thumb,
+.mobile-sidebar-content::-webkit-scrollbar-thumb {
+  background: #cbd5e0;
+  border-radius: 2px;
+}
+
+.mobile-main-content::-webkit-scrollbar-thumb:hover,
+.mobile-sidebar-content::-webkit-scrollbar-thumb:hover {
+  background: #a0aec0;
+}
+
+/* ===== SAFE AREA INSETS ===== */
+.mobile-top-bar {
+  padding-top: max(0.75rem, env(safe-area-inset-top));
+  padding-left: max(1rem, env(safe-area-inset-left));
+  padding-right: max(1rem, env(safe-area-inset-right));
+}
+
+.mobile-main-content {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+
+/* ===== ACCESSIBILITY ===== */
+@media (prefers-reduced-motion: reduce) {
+  .mobile-sidebar-overlay,
+  .mobile-sidebar-content {
+    animation: none;
+  }
+}
+
+/* ===== HIGH CONTRAST MODE ===== */
+@media (prefers-contrast: high) {
+  .mobile-top-bar {
+    border-bottom-color: #000;
+  }
+  
+  .mobile-nav-button.active {
+    background: #000;
+    color: #fff;
+  }
+}
+
+/* ===== LANDSCAPE ORIENTATION ===== */
+@media (orientation: landscape) and (max-height: 500px) {
+  .mobile-top-bar {
+    min-height: 50px;
+    padding: 0.5rem 1rem;
+  }
+  
+  .mobile-nav-buttons {
+    padding: 0.5rem 0;
+  }
+  
+  .mobile-nav-button {
+    min-height: 50px;
+  }
+}
+
+/* ===== HIDE ON DESKTOP ===== */
+@media (min-width: 768px) {
+  .mobile-app {
+    display: none;
+  }
+}

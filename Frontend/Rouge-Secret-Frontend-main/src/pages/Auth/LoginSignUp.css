@@ -1,0 +1,238 @@
+/* Container for the entire auth section */
+.auth-wrapper {
+  display: flex;
+  flex-direction: row;
+  min-height: 100vh;
+}
+
+/* Form section styling */
+.auth-form-section {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+  background-color: #E8D0DC;
+}
+
+/* Image section styling */
+.auth-image-section {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+}
+
+/* Logo styling */
+.auth-logo {
+  max-width: 60%;
+  height: auto;
+}
+
+/* Form card styling */
+.form-card {
+  width: 100%;
+  max-width: 176px;
+  background-color: #ffffff;
+  padding: 13px 12px;
+  border-radius: 4px;
+  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.07);
+}
+
+/* Header styling */
+.header h2 {
+  margin-bottom: 11px;
+  text-align: center;
+  font-size: 5px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* Input fields container */
+.inputs .input {
+  display: flex;
+  align-items: center;
+  background: #f9f9f9;
+  padding: 5px 5px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  margin-bottom: 7px;
+  transition: border 0.2s ease;
+}
+
+.inputs .input:focus-within {
+  border-color: #007bff;
+}
+
+.inputs .input img {
+  width: 10px;
+  height: 10px;
+  margin-right: 5px;
+}
+
+.inputs .input input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 7px;
+  color: #333;
+}
+
+/* Custom select wrapper */
+.custom-select-wrapper {
+  flex: 1;
+}
+
+.react-select-container {
+  width: 100%;
+}
+
+.react-select__control {
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  font-size: 7px;
+}
+
+/* Options row styling */
+.options-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 7px 0;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  font-size: 7px;
+  color: #555;
+}
+
+.checkbox-label input {
+  margin-right: 4px;
+}
+
+.forgot-password a {
+  color: #007bff;
+  text-decoration: none;
+  font-size: 7px;
+}
+
+/* Submit button styling */
+.submit-container {
+  text-align: center;
+  margin-bottom: 9px;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 5px;
+  background-color: #007bff;
+  color: #ffffff;
+  font-size: 8px;
+  font-weight: 500;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Switch message styling */
+.switch-msg {
+  text-align: center;
+  margin-bottom: 9px;
+  font-size: 7px;
+}
+
+.link-text {
+  color: #007bff;
+  cursor: pointer;
+  margin-left: 3px;
+}
+
+/* Divider styling */
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 9px 0;
+  color: #999;
+  font-size: 7px;
+}
+
+.divider hr {
+  flex: 1;
+  border: none;
+  border-top: 1px solid #ccc;
+  margin: 0 4px;
+}
+
+/* Social button styles */
+.social-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.social-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 5px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  border-radius: 4px;
+  font-size: 7px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.social-btn:hover {
+  background-color: #f0f0f0;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .auth-wrapper {
+    flex-direction: column;
+  }
+
+  .auth-image-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .auth-form-section {
+    padding: 10px;
+  }
+
+  .form-card {
+    max-width: 55%;
+    padding: 11px 9px;
+  }
+
+  .header h2 {
+    font-size: 9px;
+  }
+
+  .submit-btn {
+    font-size: 7px;
+  }
+
+  .divider {
+    font-size: 6px;
+  }
+
+  .social-btn {
+    font-size: 7px;
+  }
+} 
